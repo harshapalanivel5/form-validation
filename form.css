@@ -1,0 +1,47 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin-top: 100px;
+    
+}
+h1{
+    text-align: center;
+}
+#formvalidation{
+    border: 2px solid ;
+    width: 490px;
+    height: 470px;
+    box-shadow: 3px 3px 5px gray;
+    margin: auto;
+    display: grid;
+    padding: 20px;
+}
+.group{
+    display: flex;
+    flex-direction: column;
+    padding: 5px
+    
+}
+input{
+    height: 25px;
+    border: none;
+    border-bottom: 2px solid gray;
+    font-size: 15px;
+    margin-top: 10px;
+}
+button{
+    height: 35px;
+    background-color: rgb(103, 34, 169);    
+    
+}
+label{
+    font-size: 20px;
+}
+.error{
+    color: red;
+    padding-top: 5px;
+}
